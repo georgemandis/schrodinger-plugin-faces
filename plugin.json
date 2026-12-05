@@ -1,7 +1,7 @@
 {
   "id": "faces",
   "name": "Faces",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Blur or redact faces in images",
   "author": "georgemandis",
   "type": "native",

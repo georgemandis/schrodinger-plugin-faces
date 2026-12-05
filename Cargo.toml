@@ -1,6 +1,6 @@
 [package]
 name = "schrodinger-plugin-faces"
-version = "0.1.0"
+version = "0.1.2"
 edition = "2021"
 description = "Face blur/redact plugin for Schrödinger"
 license = "MIT"
